@@ -15,4 +15,4 @@ Extract the package and upload its contents to the repository root. Commit the f
 - Export creates a decrypted local JSON file at the user's request. Keep that export private.
 - Upload only the files in this package. Receipts, passwords, test fixtures and decrypted data do not belong in the repository.
 
-Release: `2026-11-30-v5`.
+Release: `2026-11-30-v6`.
