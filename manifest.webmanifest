@@ -1,7 +1,7 @@
 {
   "name": "私人日本旅行記帳",
   "short_name": "G×A 記帳",
-  "description": "加密旅行消費紀錄",
+  "description": "私人加密旅遊分帳，每日彙整餐飲、景點、交通、機票及酒店",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

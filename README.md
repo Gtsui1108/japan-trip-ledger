@@ -1,17 +1,18 @@
-# Gordon × Agnes · Encrypted Japan Ledger PWA
+# Private Travel Ledger
 
-Static, client-side encrypted travel ledger for iPhone Safari.
+A mobile-friendly, encrypted travel expense snapshot. The daily view combines meals, attractions, local transport, shopping, flights and accommodation. Currency balances stay separate; entries with unknown dates appear under their own section.
 
-## Upload to GitHub Pages
-1. In your **own** GitHub account, create a new repository `japan-trip-ledger` (or choose a new clean Pages repo).
-2. Extract the ZIP and upload its **contents** into the repository root (not the ZIP itself).
-3. GitHub Settings > Pages > Build and deployment > Deploy from a branch > `main` > `/ (root)` > Save.
-4. Open `https://<your-GitHub-username>.github.io/japan-trip-ledger/` and use Safari Share > Add to Home Screen.
+## Deploy
 
-**Security:** GitHub Pages is publicly reachable even if the code is stored in a private repo, depending on plan/settings. This ZIP contains AES-256-GCM **ciphertext** only; your passphrase is **not** included. Do not upload the original Google Sheets export, raw ledger JSON, unencrypted PDF, or password. Use a strong unique password supplied separately in your private chat.
+Extract the package and upload its contents to the repository root. Commit the files to the branch configured for GitHub Pages. This package uses `main` and `/ (root)`.
 
-## Notes
-- Snapshot: 2026-11-29. Google Sheets is the source of truth; this snapshot does **not** automatically sync.
-- Confirmed net: Agnes owes Gordon JPY 14,903 and HKD 516.87, calculated separately.
-- Pending items remain excluded.
-- To update, rebuild the encrypted snapshot from Google Sheets and replace `ledger.enc.json` (and increment cache version).
+## Data and updates
+
+- The private ledger is stored in `ledger.enc.json`, encrypted with AES-256-GCM and a PBKDF2-SHA256 key derived from the unlock password.
+- The unlock password is never included in the repository or sent to GitHub. Decryption happens locally in the browser.
+- The app is a static snapshot. Updating the source spreadsheet does not automatically update this site; publish a new encrypted snapshot when records change.
+- Pending amounts are excluded from settlement balances. Confirmed self-paid expenses appear in spending totals with no repayment due.
+- Export creates a decrypted local JSON file at the user's request. Keep that export private.
+- Upload only the files in this package. Receipts, passwords, test fixtures and decrypted data do not belong in the repository.
+
+Release: `2026-11-30-v4`.
