@@ -1,0 +1,23 @@
+{
+  "name": "私人日本旅行記帳",
+  "short_name": "G×A 記帳",
+  "description": "加密旅行消費紀錄",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#17243a",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
