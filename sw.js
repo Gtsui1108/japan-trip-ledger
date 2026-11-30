@@ -1,4 +1,4 @@
-const CACHE = 'private-japan-ledger-japan-trip-ledger-2026-11-30-v5';
+const CACHE = 'private-japan-ledger-japan-trip-ledger-2026-11-30-v6';
 const PREFIX = 'private-japan-ledger-japan-trip-ledger-';
 const LEGACY = new Set(['private-japan-ledger-2026-11-29-v2', 'private-japan-ledger-2026-11-30-v3']);
 const ASSETS = ['./', './index.html', './ledger.enc.json', './manifest.webmanifest', './icon192.png', './icon512.png'].map(path => new URL(path, self.registration.scope).href);
